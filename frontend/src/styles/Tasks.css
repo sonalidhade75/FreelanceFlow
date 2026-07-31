@@ -1,0 +1,98 @@
+.tasks-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.tasks-container h1,
+.tasks-container h2,
+.tasks-container p {
+  text-align: center;
+}
+
+.tasks-container input,
+.tasks-container select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.tasks-container button {
+  padding: 10px 16px;
+  margin: 8px 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.tasks-container button:hover {
+  background: #1d4ed8;
+}
+
+.task-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task-card p {
+  margin: 8px 0;
+}
+
+.task-card button:first-of-type {
+  background: #f59e0b;
+}
+
+.task-card button:first-of-type:hover {
+  background: #d97706;
+}
+
+.task-card button:last-of-type {
+  background: #dc2626;
+}
+
+.task-card button:last-of-type:hover {
+  background: #b91c1c;
+}
+
+.tasks {
+  padding: 40px;
+}
+
+.task-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.task-card h3 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.task-card p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.task-card button {
+  margin-right: 10px;
+}

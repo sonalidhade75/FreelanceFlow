@@ -1,0 +1,95 @@
+.clients-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.clients-container h1,
+.clients-container h2,
+.clients-container p {
+  text-align: center;
+}
+
+.clients-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.clients-container button {
+  padding: 10px 16px;
+  margin: 8px 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.clients-container button:hover {
+  background: #1d4ed8;
+}
+
+.client-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.client-card p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.client-card button:first-of-type {
+  background: #f59e0b;
+}
+
+.client-card button:first-of-type:hover {
+  background: #d97706;
+}
+
+.client-card button:last-of-type {
+  background: #dc2626;
+}
+
+.client-card button:last-of-type:hover {
+  background: #b91c1c;
+}
+
+.client-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.client-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.client-card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.client-card p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.client-card button {
+  margin-right: 10px;
+}
+

@@ -1,0 +1,1 @@
+const uri = "mongodb+srv://sonali8_db_user:Rupali7559@freelanceflowcluster.5f3qsae.mongodb.net/?appName=FreelanceFlowCluster";
