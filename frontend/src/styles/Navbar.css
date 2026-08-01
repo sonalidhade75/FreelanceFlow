@@ -4,20 +4,12 @@ nav {
   align-items: center;
   background: #2563eb;
   padding: 15px 30px;
-  flex-wrap: wrap;
 }
 
 nav h2 {
   color: white;
   margin: 0;
   font-size: 24px;
-}
-
-nav div {
-  display: flex;
-  gap: 15px;
-  align-items: center;
-  flex-wrap: wrap;
 }
 
 nav a {
@@ -45,27 +37,55 @@ nav button:hover {
   background: #dc2626;
 }
 
-/* Mobile Responsive */
+/* Desktop Navigation */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Hamburger */
+.menu-icon {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile */
 @media (max-width: 768px) {
+
   nav {
-    flex-direction: column;
-    padding: 15px;
-    gap: 15px;
-    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 20px;
   }
 
   nav h2 {
     font-size: 22px;
   }
 
-  nav div {
-    flex-direction: column;
-    gap: 10px;
-    width: 100%;
+  .menu-icon {
+    display: block;
+    margin-left: auto;
   }
 
-  nav a,
-  nav button {
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    margin-top: 15px;
+    gap: 12px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a,
+  .nav-links button {
     width: 100%;
     text-align: center;
   }
