@@ -7,24 +7,6 @@
   margin-bottom: 30px;
 }
 
-.project-card {
-  background-color: #ffffff;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  padding: 20px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-
-.project-card h3 {
-  color: #6c63ff;
-  margin-bottom: 10px;
-}
-
-.project-card p {
-  color: #555;
-}
-
 .projects input,
 .projects select {
   width: 100%;
@@ -48,22 +30,6 @@
 
 .projects button:hover {
   background: #1d4ed8;
-}
-
-.project-card button:first-of-type {
-  background: #f59e0b;
-}
-
-.project-card button:first-of-type:hover {
-  background: #d97706;
-}
-
-.project-card button:last-of-type {
-  background: #dc2626;
-}
-
-.project-card button:last-of-type:hover {
-  background: #b91c1c;
 }
 
 .project-card {
@@ -104,11 +70,57 @@
   color: black;
 }
 
+.project-card button:first-of-type:hover {
+  background: #eab308;
+}
+
 .project-card button:last-of-type {
   background: #ef4444;
   color: white;
 }
 
-.project-card button:hover {
-  opacity: 0.9;
+.project-card button:last-of-type:hover {
+  background: #dc2626;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .projects {
+    padding: 15px;
+  }
+
+  .projects h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .projects input,
+  .projects select {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .projects button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+  }
+
+  .project-card {
+    padding: 15px;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-card p {
+    font-size: 15px;
+    word-break: break-word;
+  }
+
+  .project-card button {
+    width: 100%;
+    margin: 8px 0;
+  }
 }

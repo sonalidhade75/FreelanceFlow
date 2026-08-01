@@ -2,47 +2,22 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
-  background-color: #6c63ff;
-}
-
-nav h2 {
-  color: white;
-  margin: 0;
-}
-
-nav div {
-  display: flex;
-  gap: 20px;
-}
-
-nav a {
-  text-decoration: none;
-  color: white;
-  font-weight: 500;
-}
-
-nav a:hover {
-  text-decoration: underline;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   background: #2563eb;
   padding: 15px 30px;
+  flex-wrap: wrap;
 }
 
 nav h2 {
   color: white;
   margin: 0;
+  font-size: 24px;
 }
 
 nav div {
   display: flex;
   gap: 15px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 nav a {
@@ -68,4 +43,30 @@ nav button {
 
 nav button:hover {
   background: #dc2626;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+    text-align: center;
+  }
+
+  nav h2 {
+    font-size: 22px;
+  }
+
+  nav div {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  nav a,
+  nav button {
+    width: 100%;
+    text-align: center;
+  }
 }

@@ -4,6 +4,10 @@
   padding: 20px;
 }
 
+.tasks {
+  padding: 40px;
+}
+
 .tasks-container h1,
 .tasks-container h2,
 .tasks-container p {
@@ -36,39 +40,6 @@
 }
 
 .task-card {
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  padding: 15px;
-  margin-top: 15px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
-}
-
-.task-card p {
-  margin: 8px 0;
-}
-
-.task-card button:first-of-type {
-  background: #f59e0b;
-}
-
-.task-card button:first-of-type:hover {
-  background: #d97706;
-}
-
-.task-card button:last-of-type {
-  background: #dc2626;
-}
-
-.task-card button:last-of-type:hover {
-  background: #b91c1c;
-}
-
-.tasks {
-  padding: 40px;
-}
-
-.task-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 12px;
@@ -95,4 +66,67 @@
 
 .task-card button {
   margin-right: 10px;
+}
+
+.task-card button:first-of-type {
+  background: #f59e0b;
+}
+
+.task-card button:first-of-type:hover {
+  background: #d97706;
+}
+
+.task-card button:last-of-type {
+  background: #dc2626;
+}
+
+.task-card button:last-of-type:hover {
+  background: #b91c1c;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .tasks-container,
+  .tasks {
+    padding: 15px;
+    margin: 20px auto;
+  }
+
+  .tasks-container h1 {
+    font-size: 24px;
+  }
+
+  .tasks-container h2 {
+    font-size: 20px;
+  }
+
+  .tasks-container input,
+  .tasks-container select {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .tasks-container button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+  }
+
+  .task-card {
+    padding: 15px;
+  }
+
+  .task-card h3 {
+    font-size: 20px;
+  }
+
+  .task-card p {
+    font-size: 15px;
+    word-break: break-word;
+  }
+
+  .task-card button {
+    width: 100%;
+    margin: 8px 0;
+  }
 }
