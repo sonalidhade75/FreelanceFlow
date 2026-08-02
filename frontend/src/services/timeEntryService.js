@@ -1,6 +1,7 @@
 import axios from "axios";
+import API_BASE_URL from "./api";
 
-const API_URL = "http://localhost:5000/api/time-entries";
+const API_URL = `${API_BASE_URL}/time-entries`;
 
 export const getTimeEntries = async () => {
   const response = await axios.get(API_URL);
