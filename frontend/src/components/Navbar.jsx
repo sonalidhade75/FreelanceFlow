@@ -7,11 +7,10 @@ function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const handleLogout = () => {
-    localStorage.removeItem("token");
-    navigate("/login");
-    window.location.reload();
-  };
-
+  localStorage.removeItem("token");
+  localStorage.removeItem("user");
+  navigate("/login");
+};
   return (
     <nav>
       <h2>FreelanceFlow</h2>
