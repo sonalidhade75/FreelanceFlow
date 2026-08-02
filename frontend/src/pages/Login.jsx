@@ -20,9 +20,6 @@ function Login() {
     console.log("Token:", localStorage.getItem("token"));
     console.log("User:", localStorage.getItem("user"));
 
-    console.log(data);
-    alert(localStorage.getItem("token"));
-
 
 navigate("/dashboard");
   } catch (error) {
